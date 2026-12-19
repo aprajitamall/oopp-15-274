@@ -1,0 +1,28 @@
+**Standard Template Library**
+-Containers=Sequebtials,Non-sequential,Ordered,Unordered
+-Algorithm
+-Iterators
+-Functors
+
+
+1.Seqentials
+-Vectors,Array,Stack,Queue,pair
+  push_back() and pop_back will tale constant time.
+
+2.Non-sequential
+types-
+i. Ordered->Map,Multimap,Set,Multiset
+ii.Unordered->unordered_set,unordered_map
+
+3.Algorithm
+-upper_bound,lower_bound,sort(comparator),max_element,min_element,accumulator,reverse,
+  count,find,next_permutation,prev_permutation.
+
+4.Iterators->point to memory address of Containers
+  begin(),end():sortcut Foreeach with auto keyword
+  1 2 3 4 5
+  begin()-will point to first element.
+  end()- will point to next to last element i.e. after last element
+
+5.Functors  
+A class  that work as a function.
